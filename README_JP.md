@@ -17,6 +17,11 @@
   <a href="./LICENSE"><img alt="License MIT" src="https://img.shields.io/badge/license-MIT-green"></a>
 </p>
 
+> [!IMPORTANT]
+> **UE5版の開発は終了しました。**
+>
+> QuickSDFToolのUE5版は開発を完了しており、新機能、バグ修正、Unreal Engineの新バージョン対応は予定していません。既存ユーザーと参照用途のため、ソースコード、ドキュメント、リリースは引き続き公開します。本プロジェクトで培った制作コンセプトは、データ互換の移植ではなくBlender向けに再設計した後継版[Quick SDF Studio](https://github.com/yeczrtu/QuickSDFBlender)へ引き継いでいます。
+
 ## デモ
 
 QuickSDFTool は、顔影制作のループを UE5 エディター内にまとめます。実際のキャラクターメッシュ上にマスクを塗り、SDF の見え方を確認し、トゥーン / セルシェーディング用のしきい値テクスチャとしてベイクできます。
@@ -109,7 +114,7 @@ YourProject/
 | --- | --- |
 | 5.7.4 | 必須リリース検証ターゲット |
 | 5.7.x | v1.1.0 のサポート対象 |
-| 5.8+ | 対応予定。ただし v1.1.0 リリース検証は未実施 |
+| 5.8+ | 非対応。互換対応の予定なし |
 | 5.6 以前 | 非対応 |
 
 v1.1.0 の source release は Unreal Engine 5.7.4 を必須検証 version としています。source-built、licensee、custom、または異なる engine build で使う場合も含め、使用中の engine build に合わせて source から再ビルドしてください。
@@ -121,13 +126,13 @@ v1.1.0 の source release は Unreal Engine 5.7.4 を必須検証 version とし
 - [Material Setup](./docs/ja/material-setup.md)
 - [Troubleshooting](./docs/ja/troubleshooting.md)
 - [Release Notes](./docs/release-notes/v1.1.0.md)
-- [Roadmap](./docs/ja/roadmap.md)
+- [開発終了前のRoadmap（履歴）](./docs/ja/roadmap.md)
 - [Development Notes](./docs/ja/development.md)
 - [English README](./README.md)
 
 ## コントリビューション
 
-ドキュメント、UE version 検証、小さなワークフロー修正、sample content の追加を歓迎します。変更範囲は小さく保ち、pull request には再現手順または検証内容を書いてください。
+本プロジェクトは開発を終了しており、機能追加や互換対応を目的とした継続開発は受け付けていません。Issueやpull requestは確認されない場合があります。ライセンス条件の範囲でforkして開発を継続できます。
 
 ## 謝辞
 

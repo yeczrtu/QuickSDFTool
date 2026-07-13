@@ -21,6 +21,11 @@
   <a href="./LICENSE"><img alt="License MIT" src="https://img.shields.io/badge/license-MIT-green"></a>
 </p>
 
+> [!IMPORTANT]
+> **Development has ended.**
+>
+> Active development of the UE5 version of QuickSDFTool is complete. No new features, bug fixes, or Unreal Engine compatibility updates are planned. The existing source code, documentation, and releases remain available for current users and reference. The authoring concepts developed here continue in [Quick SDF Studio for Blender](https://github.com/yeczrtu/QuickSDFBlender), which is a Blender-focused redesign rather than a data-compatible port.
+
 ## Demo
 
 QuickSDFTool brings the face-shadow authoring loop into the UE5 editor: paint masks on the actual character mesh, preview the SDF result, and bake a threshold texture for toon or cel-shading materials.
@@ -113,7 +118,7 @@ Then regenerate project files, build the project, enable **QuickSDFTool**, and r
 | --- | --- |
 | 5.7.4 | Required release verification target |
 | 5.7.x | Supported target for v1.1.0 |
-| 5.8+ | Intended to be supported, but not v1.1.0 release-tested |
+| 5.8+ | Not supported; no compatibility work is planned |
 | 5.6 and earlier | Not supported |
 
 The v1.1.0 source release targets Unreal Engine 5.7.4 as the required verification version. Rebuild the plugin from source for your exact engine build, especially if you use a source-built, licensee, custom, or otherwise different engine build.
@@ -125,13 +130,13 @@ The v1.1.0 source release targets Unreal Engine 5.7.4 as the required verificati
 - [Material Setup](./docs/material-setup.md)
 - [Troubleshooting](./docs/troubleshooting.md)
 - [Release Notes](./docs/release-notes/v1.1.0.md)
-- [Roadmap](./docs/roadmap.md)
+- [Archived Roadmap (historical)](./docs/roadmap.md)
 - [Development Notes](./docs/development.md)
 - [日本語 README](./README_JP.md)
 
 ## Contributing
 
-Contributions are welcome. Good first areas are documentation, UE version verification, small workflow fixes, and sample content. Keep changes scoped and include reproduction or verification notes in pull requests.
+This project is no longer under active development and is not accepting planned feature or compatibility work. Issues and pull requests may remain unreviewed. Forks may continue development under the terms of the license.
 
 ## Acknowledgments
 

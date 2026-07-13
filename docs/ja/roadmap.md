@@ -1,16 +1,16 @@
 ---
-title: Roadmap
-description: QuickSDFTool 1.0 以降のロードマップと計画中の機能要件。
+title: Roadmap（アーカイブ）
+description: UE5版の開発終了後に履歴として保存しているQuickSDFToolのロードマップ。
 permalink: /ja/roadmap/
 lang: ja
 alternate_url: /roadmap/
 alternate_label: English
 ---
 
-# Roadmap
+# Roadmap（アーカイブ）
 
 > [!IMPORTANT]
-> この roadmap は、stable plugin を使う artist にとっての信頼性、互換性、初回導入成功率を最も改善する順に並べています。
+> UE5版の開発は終了しました。以下の項目は履歴として残しているもので、今後の実装予定ではありません。制作コンセプトは[Blender版Quick SDF Studio](https://github.com/yeczrtu/QuickSDFBlender)へ引き継いでいます。
 
 ## P0: Stabilize 1.0 Follow-Up
 

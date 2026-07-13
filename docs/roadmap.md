@@ -1,16 +1,16 @@
 ---
-title: Roadmap
-description: Post-1.0 QuickSDFTool roadmap and planned feature requirements.
+title: Roadmap (Archived)
+description: Historical QuickSDFTool roadmap retained after UE5 development ended.
 permalink: /roadmap/
 lang: en
 alternate_url: /ja/roadmap/
 alternate_label: 日本語
 ---
 
-# Roadmap
+# Roadmap (Archived)
 
 > [!IMPORTANT]
-> The roadmap is ordered by what most improves trust, compatibility, and first-run success for artists using the stable plugin.
+> UE5 development has ended. The items below are retained as a historical record and are not planned work. The project's authoring concepts continue in [Quick SDF Studio for Blender](https://github.com/yeczrtu/QuickSDFBlender).
 
 ## P0: Stabilize 1.0 Follow-Up
 
